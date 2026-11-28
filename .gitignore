@@ -1,0 +1,49 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Diagnostic & temporary test files
+*.b64
+b64.txt
+test_*.js
+test_*.cjs
+test_*.mjs
+run_*.js
+run_*.cjs
+run_*.mjs
+
+# Dependency directories
+node_modules/
+
+# Production build artifacts
+dist/
+dist-ssr/
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+Thumbs.db
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+!.env.example
+
+# Large dataset archives (not to be committed to GitHub)
+archive/
